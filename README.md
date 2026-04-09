@@ -39,3 +39,16 @@ The app features seven standard musical notes, each mapped to a specific color a
 | **Sol** | G | 🩵 Teal (`#FF43AA8B`) | `note5.wav` |
 | **La** | A | 🔵 Blue (`#FF4D96FF`) | `note6.wav` |
 | **Ti** | B | 🟣 Purple (`#FF8E7DFF`)| `note7.wav` |
+
+<br>
+
+---
+
+<div align="center">
+
+### 👨‍💻 Developed & Designed by
+# ✨ Alvin J. Guillermo ✨
+
+❤️ 🧡 💛 💚 🩵 💙 💜
+
+</div>
