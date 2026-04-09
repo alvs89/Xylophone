@@ -12,7 +12,7 @@
 
 <br>
 
-> **Description:** > Xylophone Studio is an interactive mobile application built with Flutter. Designed with Human-Computer Interaction (HCI) principles in mind, it provides a highly responsive, tactile, and auditory experience. Tapping the vibrant bars triggers distinct, high-fidelity xylophone sounds, bringing the joy of physical instruments into the digital world.
+> **Description:** Xylophone Studio is an interactive mobile application built with Flutter. Designed with Human-Computer Interaction (HCI) principles in mind, it provides a highly responsive, tactile, and auditory experience. Tapping the vibrant bars triggers distinct, high-fidelity xylophone sounds, bringing the joy of physical instruments into the digital world.
 
 ---
 
@@ -39,11 +39,3 @@ The app features seven standard musical notes, each mapped to a specific color a
 | **Sol** | G | 🩵 Teal (`#FF43AA8B`) | `note5.wav` |
 | **La** | A | 🔵 Blue (`#FF4D96FF`) | `note6.wav` |
 | **Ti** | B | 🟣 Purple (`#FF8E7DFF`)| `note7.wav` |
-
----
-
-## 📸 App Preview
-
-<div align="center">
-  <img src="#" alt="Xylophone App UI" width="300"/>
-</div>
